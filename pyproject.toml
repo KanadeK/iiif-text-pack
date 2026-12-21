@@ -8,7 +8,7 @@ version = "0.1.1"
 description = "Build an offline reading companion from IIIF Presentation 3 text annotations."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 authors = [{name = "KanadeK"}]
 dependencies = []
 
